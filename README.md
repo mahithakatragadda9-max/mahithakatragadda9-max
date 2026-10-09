@@ -107,7 +107,7 @@ An AI-powered learning platform developed during my internship to help students 
 | Role       | Full Stack Development                     |
 | Status     | Active Development                      |
 
-[Live Demo](https://ai-powered-dsa-learning-platform-mamgvs0kn-mahi-k.vercel.app/)
+[Live Demo](https://ai-powered-dsa-learning-platform.vercel.app/)
 
 ---
 
