@@ -8,7 +8,7 @@
 
 # 👋 Hi, I'm Mahitha Katragadda
 
-### B.Tech CSE (AI & ML) Student | Python Developer | AI & ML Enthusiast
+###"AI/ML Engineer building low-latency Agentic RAG systems, FastAPI backends, and real-time multilingual voice agents."
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Building+Intelligent+Software;Learning+Machine+Learning+%26+LLMs;Building+AI-Powered+Applications;Open+Source+Learner" />
 
@@ -112,8 +112,7 @@ An AI-powered learning platform developed during my internship to help students 
 ---
 
 ### NEXUS-NOC — Agentic RAG Copilot
-
-An AI-powered telecom NOC copilot that uses **Agentic RAG, FAISS vector search, Gemini, historical incident matching, and evidence-grounded recommendations** for 4G/5G network incident analysis.
+Built an evidence-grounded telecom NOC copilot using FAISS and Gemini with strict source citations and refusal logic when confidence is low that uses **Agentic RAG, FAISS vector search, Gemini, historical incident matching, and evidence-grounded recommendations** for 4G/5G network incident analysis.
 
 ### Key Features
 
